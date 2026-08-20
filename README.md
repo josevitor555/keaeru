@@ -15,6 +15,7 @@
   <br />
   <sub>New identity. Same philosophy.</sub>
 </p>
+
 > [!IMPORTANT]
 > Kaeru is currently in the **idea validation and early experimentation stage**.
 > The APIs, architecture and examples shown here are proposals and may change significantly.
