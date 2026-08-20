@@ -1,13 +1,20 @@
-<div align="center">
+<p align="center">
+  <img
+    src="./images/banner_kaeru.png"
+    alt="Kaeru — Structured by default. Flexible by design."
+    width="100%"
+  />
+</p>
 
-# Kaeru
+<h1 align="center">Kaeru</h1>
 
-**A TypeScript framework concept focused on structure, simplicity and developer experience.**
-
-New identity. Same philosophy.
-
-</div>
-
+<p align="center">
+  <strong>
+    A TypeScript framework concept focused on structure, simplicity and developer experience.
+  </strong>
+  <br />
+  <sub>New identity. Same philosophy.</sub>
+</p>
 > [!IMPORTANT]
 > Kaeru is currently in the **idea validation and early experimentation stage**.
 > The APIs, architecture and examples shown here are proposals and may change significantly.
